@@ -18,5 +18,4 @@ En alternance chez [**TLD**](https://www.tld-group.com/) depuis 2023, je fais é
 - **[GameGuesser](https://gameguesser.antonyhuart.fr)** : deviner un jeu vidéo pendant que sa jaquette se dévoile. Symfony 8.
 - **[Cadence](https://github.com/Antony35/Cadence)** : réviser ses enchaînements de muay-thaï, hors ligne. Flutter.
 - **[Dimanche Batch](https://github.com/Antony35/Dimanche-batch)** : le batch cooking du dimanche, planifié par IA. React Native.
-- **[La Recette du Rythme](https://github.com/Antony35/La-Recette-du-Rythme)** : apprendre le JavaScript en faisant de la musique, écrit avec [Théo](https://github.com/getill). Astro.
- 
+- **[La Recette du Rythme](https://antony35.github.io/La-Recette-du-Rythme/)** : apprendre le JavaScript en faisant de la musique, écrit avec [Théo](https://github.com/getill). Astro.
